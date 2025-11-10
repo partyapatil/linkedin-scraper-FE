@@ -8,7 +8,6 @@ function App() {
   const [profiles, setProfiles] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-let url=process.env
   const handleScrape = async () => {
     if (!query.trim()) {
       setError("Please enter a search query");
